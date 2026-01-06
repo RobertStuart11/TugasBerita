@@ -1,0 +1,65 @@
+[90m= [39m[34;4mApp\Models\News[39;24m {#6057
+    [34mid[39m: [35m1[39m,
+    [34mtitle[39m: "[32mMasa Depan Kecerdasan Buatan[39m",
+    [34mexcerpt[39m: "[32mAI akan mengubah cara kita bekerja dalam 5 tahun ke depan.[39m",
+    [34mcontent[39m: "[32m<p>Artikel lengkap tentang kecerdasan buatan...</p>[39m",
+    [34mauthor_id[39m: [35m1[39m,
+    [34mcategory_id[39m: [35m1[39m,
+    [34mpublished_at[39m: "[32m2026-01-06 03:46:01[39m",
+    [34mstatus[39m: "[32mpublished[39m",
+    [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+    [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+    [34mauthor[39m: [34;4mApp\Models\User[39;24m {#6499
+      [34mid[39m: [35m1[39m,
+      [34mname[39m: "[32mRobert Penulis[39m",
+      [34memail[39m: "[32mrobert@berita.com[39m",
+      [34memail_verified_at[39m: "[32m2026-01-06 03:46:01[39m",
+      #[33mpassword[39m: "[32m$2y$12$UqB742exmACRqutqa.Y/o.xlTVTd0iGAkpwcb70OYZFFxdMl6fGQO[39m",
+      #[33mremember_token[39m: "[32mLOUMM2xSyC[39m",
+      [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+      [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+      [34mprofile[39m: [34;4mApp\Models\Profile[39;24m {#6083
+        [34mid[39m: [35m1[39m,
+        [34muser_id[39m: [35m1[39m,
+        [34mbio[39m: "[32mPenulis teknologi dan gadget.[39m",
+        [34mphone[39m: "[32m081234567890[39m",
+        [34mphoto_url[39m: "[32mhttps://via.placeholder.com/150[39m",
+        [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+        [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+      },
+    },
+    [34mcategory[39m: [34;4mApp\Models\Category[39;24m {#6492
+      [34mid[39m: [35m1[39m,
+      [34mname[39m: "[32mTeknologi[39m",
+      [34mslug[39m: "[32mteknologi[39m",
+      [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+      [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+    },
+    [34mtags[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#6061
+      [34mall[39m: [
+        [34;4mApp\Models\Tag[39;24m {#6082
+          [34mid[39m: [35m1[39m,
+          [34mname[39m: "[32mAI[39m",
+          [34mslug[39m: "[32mai[39m",
+          [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+          [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+          [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#6503
+            [34mnews_id[39m: [35m1[39m,
+            [34mtag_id[39m: [35m1[39m,
+          },
+        },
+        [34;4mApp\Models\Tag[39;24m {#6076
+          [34mid[39m: [35m2[39m,
+          [34mname[39m: "[32mGadget[39m",
+          [34mslug[39m: "[32mgadget[39m",
+          [34mcreated_at[39m: "[32m2026-01-06 03:46:01[39m",
+          [34mupdated_at[39m: "[32m2026-01-06 03:46:01[39m",
+          [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\Pivot[39;24m {#6059
+            [34mnews_id[39m: [35m1[39m,
+            [34mtag_id[39m: [35m2[39m,
+          },
+        },
+      ],
+    },
+  }
+
